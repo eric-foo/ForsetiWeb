@@ -38,16 +38,18 @@ changing providers must never require more than changing one URL.
 
 - Surface: W3 full parchment `#F5EFE3` (artifact blocks — forms, reports — may
   sit pure white on it). Ink `#2A2620` · muted `#655C4E` · hairline `#E5DCC9`.
-- Accent: **forest `#1F4232`** (hover `#18382A`) — the only accent; used for the
-  rule, CTA fill, links, focus rings, and section labels. Wine `#6D1A36` is a
-  named reserve for non-text elements only (seal/band/fill — never text). Navy
-  was eliminated. Do not reopen the accent without owner word.
+- Accent: **deep emerald `#0D5C41`** (hover `#0A4A34`) — the only accent; used
+  for the rule, CTA fill, links, focus rings, and section labels. Owner-ratified
+  2026-07-03, superseding forest `#1F4232` (same-day owner amendment). Wine
+  `#6D1A36` is a named reserve for non-text elements only (seal/band/fill —
+  never text). Navy was eliminated. Do not reopen the accent without owner word.
 - Wordmark: FORSETI in Source Serif 4, weight 500, uppercase, letter-spacing
-  0.22em, accompanied by the 1px forest rule. Never bolder than 500, never
+  0.22em, accompanied by the 1px accent rule. Never bolder than 500, never
   condensed, never on dark surfaces.
 - Type: Source Serif 4 (500) for display/headings; Inter 400/500 for text/UI;
   labels 11.5px tracked caps; max two faces; max weight 500; no italics in UI.
-- CTA: always filled forest, 3px radius, `#FBFAF6` text. No outline variant.
+- CTA: always filled with the accent, 3px radius, `#FBFAF6` text. No outline
+  variant.
 - Loudness: measured. Register: grading-house × counsel.
 
 ## Working discipline

@@ -1,11 +1,11 @@
 /* Forseti holding page — locked identity kit (owner-ratified 2026-07-03).
-   Surface W3 parchment; ink/muted/hairline; forest accent (the only accent).
+   Surface W3 parchment; ink/muted/hairline; deep-emerald accent (the only accent).
    See AGENTS.md for the kit contract before changing any value here. */
 
 :root{
   --surface:#F5EFE3; --ink:#2A2620; --muted:#655C4E; --hair:#E5DCC9;
   --field:#FFFFFF; --onaccent:#FBFAF6;
-  --accent:#1F4232; --accent-hover:#18382A;
+  --accent:#0D5C41; --accent-hover:#0A4A34;
 }
 html,body{height:100%;}
 body{margin:0; background:var(--surface); color:var(--ink);}
