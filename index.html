@@ -24,12 +24,12 @@
       <h1>Evidence-backed decisions for consumer markets.</h1>
       <p class="support">Built to a judgment-quality standard.</p>
       <a class="stdlink" href="#" onclick="return false">About the standard &rarr;</a>
-      <!-- Waitlist form is intentionally inert: the form-provider endpoint attaches here
-           at the owner-attended account step (see AGENTS.md — thin, swappable dependency). -->
-      <div class="capture">
-        <input type="email" placeholder="name@company.com" aria-label="Email address" />
-        <button type="button" class="cta">JOIN THE WAITLIST</button>
-      </div>
+      <!-- Waitlist form posts to Formspree (thin, swappable dependency — see AGENTS.md).
+           Changing providers must never require more than changing the action URL. -->
+      <form class="capture" action="https://formspree.io/f/xpqgkayz" method="POST">
+        <input type="email" name="email" required placeholder="name@company.com" aria-label="Email address" />
+        <button type="submit" class="cta">JOIN THE WAITLIST</button>
+      </form>
       <p class="formnote">One email when there is something worth showing. No spam.</p>
     </main>
   </div>
