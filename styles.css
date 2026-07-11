@@ -1,11 +1,13 @@
-/* Forseti holding page — locked identity kit (owner-ratified 2026-07-03).
-   Surface W3 parchment; ink/muted/hairline; deep-emerald accent (the only accent).
+/* Forseti holding page — locked identity kit (owner-ratified 2026-07-08).
+   Surface white; ink/muted/hairline; deep-navy accent (the only accent).
    See AGENTS.md for the kit contract before changing any value here. */
 
 :root{
-  --surface:#F5EFE3; --ink:#2A2620; --muted:#655C4E; --hair:#E5DCC9;
+  --surface:#FFFFFF; --surface-2:#F5F3EE; --ink:#2A2620; --muted:#655C4E; --hair:#E5E2D8;
+  --line-strong:#8F887B; /* form-control borders — hairline fails WCAG 1.4.11 on white */
   --field:#FFFFFF; --onaccent:#FBFAF6;
-  --accent:#0D5C41; --accent-hover:#0A4A34;
+  --accent:#123047; --accent-hover:#0D2436;
+  --cta:#6D1A36; --cta-hover:#57142B;
 }
 html,body{height:100%;}
 body{margin:0; background:var(--surface); color:var(--ink);}
@@ -13,17 +15,16 @@ body{margin:0; background:var(--surface); color:var(--ink);}
   body, .cta, .rule{transition:background-color .25s ease, color .25s ease, border-color .25s ease;}
 }
 .wrap{max-width:1120px; margin:0 auto; padding:0 48px; box-sizing:border-box;}
-.fold{min-height:100vh; display:flex; flex-direction:column;}
+.fold{background:var(--surface);}
 .site-header{display:flex; justify-content:space-between; align-items:baseline;
   padding:36px 0 22px; border-bottom:1px solid var(--hair);}
 .wm{font-family:'Source Serif 4',Georgia,serif; font-weight:500; font-size:19px;
-  letter-spacing:0.22em; color:var(--ink); text-decoration:none;}
+  letter-spacing:0.22em; color:var(--accent); text-decoration:none;}
 nav{display:flex; gap:28px;}
 .navlink{font-family:Inter,system-ui,sans-serif; font-size:13px; letter-spacing:0.04em;
-  color:var(--muted); text-decoration:none;}
-.navlink:hover{color:var(--accent);}
-.fold main{flex:1; display:flex; flex-direction:column; justify-content:center;
-  padding:64px 0 110px; max-width:780px;}
+  color:var(--accent); text-decoration:none;}
+.navlink:hover{color:var(--accent-hover);}
+.fold main{padding:64px 0 110px; max-width:780px;}
 .rule{width:88px; border-top:1px solid var(--accent); margin:0 0 30px;}
 h1{font-family:'Source Serif 4',Georgia,serif; font-weight:500;
   font-size:clamp(34px,4.6vw,54px); line-height:1.14; letter-spacing:0.004em;
@@ -35,37 +36,37 @@ h1{font-family:'Source Serif 4',Georgia,serif; font-weight:500;
 .stdlink:hover{text-decoration:underline;}
 .capture{display:flex; gap:12px; flex-wrap:wrap; max-width:540px;}
 .capture input{flex:1; min-width:230px; font-family:Inter,system-ui,sans-serif;
-  font-size:14px; padding:13px 16px; border:1px solid var(--hair);
+  font-size:14px; padding:13px 16px; border:1px solid var(--line-strong);
   background:var(--field); color:var(--ink); border-radius:3px;}
 .capture input:focus{outline:2px solid var(--accent); outline-offset:1px; border-color:var(--accent);}
-.capture input::placeholder{color:#9A9284;}
+.capture input::placeholder{color:var(--muted);}
 .cta{font-family:Inter,system-ui,sans-serif; font-weight:500; font-size:11.5px;
-  letter-spacing:0.1em; background:var(--accent); color:var(--onaccent); border:none;
+  letter-spacing:0.1em; background:var(--cta); color:var(--onaccent); border:none;
   border-radius:3px; padding:13px 24px; cursor:pointer;}
-.cta:hover{background:var(--accent-hover);}
+.cta:hover{background:var(--cta-hover);}
 .cta:focus-visible{outline:2px solid var(--ink); outline-offset:2px;}
 .formnote{font-family:Inter,system-ui,sans-serif; font-size:12px; color:var(--muted);
-  margin:12px 0 0; opacity:.85;}
-.build{border-top:1px solid var(--hair); padding:92px 0 96px;}
+  margin:12px 0 0;}
+.build{background:var(--surface-2); border-top:1px solid var(--hair); padding:92px 0 96px;}
 .build h2{font-family:'Source Serif 4',Georgia,serif; font-weight:500;
   font-size:clamp(24px,3vw,30px); margin:0 0 44px;}
 .stubs{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:40px 36px; max-width:980px;}
 .stub{border-top:1px solid var(--hair); padding-top:18px;}
-.stub .lab{font-family:Inter,system-ui,sans-serif; font-size:11px; font-weight:500;
+.stub .lab{font-family:Inter,system-ui,sans-serif; font-size:11.5px; font-weight:500;
   letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin:0 0 10px;}
 .stub p{font-family:Inter,system-ui,sans-serif; font-size:13.5px; line-height:1.65;
   color:var(--muted); margin:0; max-width:34ch;}
-.site-footer{border-top:1px solid var(--hair); padding:30px 0 34px;}
+.site-footer{background:var(--surface-2); border-top:1px solid var(--hair); padding:30px 0 34px;}
 .site-footer .row{display:flex; justify-content:space-between; align-items:baseline;
   flex-wrap:wrap; gap:12px;}
 .f-wm{font-family:'Source Serif 4',Georgia,serif; font-weight:500; font-size:13px;
-  letter-spacing:0.22em; color:var(--muted);}
+  letter-spacing:0.22em; color:var(--accent);}
 .f-links{display:flex; gap:22px;}
-.f-links a{font-family:Inter,system-ui,sans-serif; font-size:12.5px; color:var(--muted); text-decoration:none;}
-.f-links a:hover{color:var(--accent);}
-.f-copy{font-family:Inter,system-ui,sans-serif; font-size:12.5px; color:var(--muted); opacity:.8;}
+.f-links a{font-family:Inter,system-ui,sans-serif; font-size:12.5px; color:var(--accent); text-decoration:none;}
+.f-links a:hover{color:var(--accent-hover);}
+.f-copy{font-family:Inter,system-ui,sans-serif; font-size:12.5px; color:var(--muted);}
 .mocknote{position:fixed; left:20px; bottom:14px; font-family:Inter,system-ui,sans-serif;
-  font-size:11px; color:var(--muted); opacity:.75; max-width:60ch;}
+  font-size:11px; color:var(--muted); max-width:60ch;}
 
 /* Simple prose pages (privacy) on the same kit */
 .page main{padding:64px 0 110px; max-width:680px;}
