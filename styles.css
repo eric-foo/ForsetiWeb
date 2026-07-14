@@ -1,5 +1,9 @@
-/* Forseti holding page — locked identity kit (owner-ratified 2026-07-08).
+/* Forseti holding page — locked identity kit (owner-ratified 2026-07-08;
+   spacing scale + display-grade h1 ratified 2026-07-15).
    Surface white; ink/muted/hairline; deep-navy accent (the only accent).
+   All spacing snaps to the ten-token scale — no ad-hoc values.
+   h1 pins 'opsz' 60 (display grade) on the variable Source Serif 4; wordmarks
+   stay at auto text grade (display grade too thin at 19px/13px — owner call).
    See AGENTS.md for the kit contract before changing any value here. */
 
 :root{
@@ -8,75 +12,78 @@
   --field:#FFFFFF; --onaccent:#FBFAF6;
   --accent:#123047; --accent-hover:#0D2436;
   --cta:#6D1A36; --cta-hover:#57142B;
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px;
+  --sp-6:32px; --sp-7:48px; --sp-8:64px; --sp-9:96px; --sp-10:128px;
 }
 html,body{height:100%;}
 body{margin:0; background:var(--surface); color:var(--ink);}
 @media (prefers-reduced-motion: no-preference){
   body, .cta, .rule{transition:background-color .25s ease, color .25s ease, border-color .25s ease;}
 }
-.wrap{max-width:1120px; margin:0 auto; padding:0 48px; box-sizing:border-box;}
+.wrap{max-width:1120px; margin:0 auto; padding:0 var(--sp-7); box-sizing:border-box;}
 .fold{background:var(--surface);}
 .site-header{display:flex; justify-content:space-between; align-items:baseline;
-  padding:36px 0 22px; border-bottom:1px solid var(--hair);}
+  padding:var(--sp-6) 0 var(--sp-5); border-bottom:1px solid var(--hair);}
 .wm{font-family:'Source Serif 4',Georgia,serif; font-weight:500; font-size:19px;
   letter-spacing:0.22em; color:var(--accent); text-decoration:none;}
-nav{display:flex; gap:28px;}
+nav{display:flex; gap:var(--sp-5);}
 .navlink{font-family:Inter,system-ui,sans-serif; font-size:13px; letter-spacing:0.04em;
   color:var(--accent); text-decoration:none;}
 .navlink:hover{color:var(--accent-hover);}
-.fold main{padding:64px 0 110px; max-width:780px;}
-.rule{width:88px; border-top:1px solid var(--accent); margin:0 0 30px;}
+.fold main{padding:var(--sp-8) 0 var(--sp-10); max-width:780px;}
+.rule{width:88px; border-top:1px solid var(--accent); margin:0 0 var(--sp-6);}
 h1{font-family:'Source Serif 4',Georgia,serif; font-weight:500;
   font-size:clamp(34px,4.6vw,54px); line-height:1.14; letter-spacing:0.004em;
-  color:var(--ink); margin:0 0 22px; text-wrap:balance;}
+  color:var(--ink); margin:0 0 var(--sp-5); text-wrap:balance;
+  font-variation-settings:'opsz' 60;}
 .support{font-family:Inter,system-ui,sans-serif; font-size:16.5px; line-height:1.65;
-  color:var(--muted); margin:0 0 14px; max-width:52ch;}
+  color:var(--muted); margin:0 0 var(--sp-3); max-width:52ch;}
 .stdlink{font-family:Inter,system-ui,sans-serif; font-size:13.5px; color:var(--accent);
-  text-decoration:none; display:inline-block; margin:0 0 46px;}
+  text-decoration:none; display:inline-block; margin:0 0 var(--sp-7);}
 .stdlink:hover{text-decoration:underline;}
-.capture{display:flex; gap:12px; flex-wrap:wrap; max-width:540px;}
+.capture{display:flex; gap:var(--sp-3); flex-wrap:wrap; max-width:540px;}
 .capture input{flex:1; min-width:230px; font-family:Inter,system-ui,sans-serif;
-  font-size:14px; padding:13px 16px; border:1px solid var(--line-strong);
+  font-size:14px; padding:var(--sp-3) var(--sp-4); border:1px solid var(--line-strong);
   background:var(--field); color:var(--ink); border-radius:3px;}
 .capture input:focus{outline:2px solid var(--accent); outline-offset:1px; border-color:var(--accent);}
 .capture input::placeholder{color:var(--muted);}
 .cta{font-family:Inter,system-ui,sans-serif; font-weight:500; font-size:11.5px;
   letter-spacing:0.1em; background:var(--cta); color:var(--onaccent); border:none;
-  border-radius:3px; padding:13px 24px; cursor:pointer;}
+  border-radius:3px; padding:var(--sp-3) var(--sp-5); cursor:pointer;}
 .cta:hover{background:var(--cta-hover);}
 .cta:focus-visible{outline:2px solid var(--ink); outline-offset:2px;}
 .formnote{font-family:Inter,system-ui,sans-serif; font-size:12px; color:var(--muted);
-  margin:12px 0 0;}
-.build{background:var(--surface-2); border-top:1px solid var(--hair); padding:92px 0 96px;}
+  margin:var(--sp-3) 0 0;}
+.build{background:var(--surface-2); border-top:1px solid var(--hair); padding:var(--sp-9) 0;}
 .build h2{font-family:'Source Serif 4',Georgia,serif; font-weight:500;
-  font-size:clamp(24px,3vw,30px); margin:0 0 44px;}
-.stubs{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:40px 36px; max-width:980px;}
-.stub{border-top:1px solid var(--hair); padding-top:18px;}
+  font-size:clamp(24px,3vw,30px); margin:0 0 var(--sp-7);}
+.stubs{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:var(--sp-7) var(--sp-6); max-width:980px;}
+.stub{border-top:1px solid var(--hair); padding-top:var(--sp-4);}
 .stub .lab{font-family:Inter,system-ui,sans-serif; font-size:11.5px; font-weight:500;
-  letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin:0 0 10px;}
+  letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin:0 0 var(--sp-2);}
 .stub p{font-family:Inter,system-ui,sans-serif; font-size:13.5px; line-height:1.65;
   color:var(--muted); margin:0; max-width:34ch;}
-.site-footer{background:var(--surface-2); border-top:1px solid var(--hair); padding:30px 0 34px;}
+.site-footer{background:var(--surface-2); border-top:1px solid var(--hair); padding:var(--sp-6) 0;}
 .site-footer .row{display:flex; justify-content:space-between; align-items:baseline;
-  flex-wrap:wrap; gap:12px;}
+  flex-wrap:wrap; gap:var(--sp-3);}
 .f-wm{font-family:'Source Serif 4',Georgia,serif; font-weight:500; font-size:13px;
   letter-spacing:0.22em; color:var(--accent);}
-.f-links{display:flex; gap:22px;}
+.f-links{display:flex; gap:var(--sp-5);}
 .f-links a{font-family:Inter,system-ui,sans-serif; font-size:12.5px; color:var(--accent); text-decoration:none;}
 .f-links a:hover{color:var(--accent-hover);}
 .f-copy{font-family:Inter,system-ui,sans-serif; font-size:12.5px; color:var(--muted);}
-.mocknote{position:fixed; left:20px; bottom:14px; font-family:Inter,system-ui,sans-serif;
+.mocknote{position:fixed; left:var(--sp-4); bottom:var(--sp-4); font-family:Inter,system-ui,sans-serif;
   font-size:11px; color:var(--muted); max-width:60ch;}
 
 /* Simple prose pages (privacy) on the same kit */
-.page main{padding:64px 0 110px; max-width:680px;}
+.page main{padding:var(--sp-8) 0 var(--sp-10); max-width:680px;}
 .page h1{font-size:clamp(28px,3.4vw,38px);}
 .page p{font-family:Inter,system-ui,sans-serif; font-size:14.5px; line-height:1.7;
-  color:var(--ink); max-width:65ch; margin:0 0 16px;}
+  color:var(--ink); max-width:65ch; margin:0 0 var(--sp-4);}
 .page p.muted{color:var(--muted);}
 
 @media (max-width:640px){
-  .wrap{padding:0 24px;}
-  .fold main{padding:48px 0 90px;}
-  nav{gap:18px;}
+  .wrap{padding:0 var(--sp-5);}
+  .fold main{padding:var(--sp-7) 0 var(--sp-9);}
+  nav{gap:var(--sp-4);}
 }
