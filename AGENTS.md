@@ -47,6 +47,13 @@ without owner word.
   than 500, never condensed, never on dark surfaces.
 - Type: Source Serif 4 (500) for display/headings; Inter 400/500 for text/UI;
   labels 11.5px tracked caps; max two faces; max weight 500; no italics in UI.
+- Optical size (owner-ratified 2026-07-15): the hosted Source Serif 4 woff2 is
+  the variable cut with the full opsz axis (8–60). h1 pins the display grade
+  (`font-variation-settings:'opsz' 60`); wordmarks stay at auto text grade —
+  display grade reads too thin at 19px/13px (owner call).
+- Spacing (owner-ratified 2026-07-15): ten-token scale `--sp-1`..`--sp-10` =
+  4/8/12/16/24/32/48/64/96/128px. All spacing snaps to the scale — no ad-hoc
+  values. Fold bottom breathing is `--sp-10` (128px).
 - CTA: always filled with the CTA color, 3px radius, `#FBFAF6` text. No
   outline variant.
 - Loudness: measured. Register: grading-house × counsel.
