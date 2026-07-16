@@ -14,16 +14,19 @@
     <header class="site-header">
       <a class="wm" href="/">FORSETI</a>
       <nav>
-        <a class="navlink" href="#" onclick="return false">About</a>
-        <a class="navlink" href="#" onclick="return false">The Standard</a>
-        <a class="navlink" href="#" onclick="return false">Contact</a>
+        <a class="navlink" href="#standard">The Standard</a>
+        <a class="navlink" href="#about">About</a>
+        <a class="navlink" href="#contact">Contact</a>
       </nav>
     </header>
     <main>
       <div class="rule" aria-hidden="true"></div>
+      <!-- LAYER-2 SWAP SEAM: the h1 and .support below are the elements later
+           replaced with confirmed buyer language (owner-gated). Nothing else
+           on the page may depend on their wording. -->
       <h1>Evidence-backed decisions for consumer markets.</h1>
       <p class="support">Built to a judgment-quality standard.</p>
-      <a class="stdlink" href="#" onclick="return false">About the standard &rarr;</a>
+      <a class="stdlink" href="#standard">About the standard &rarr;</a>
       <!-- Waitlist form posts to Formspree (thin, swappable dependency — see AGENTS.md).
            Changing providers must never require more than changing the action URL. -->
       <form class="capture" action="https://formspree.io/f/xpqgkayz" method="POST">
@@ -35,9 +38,14 @@
   </div>
 </div>
 
-<section class="build">
+<section class="build" id="standard">
   <div class="wrap">
-    <h2>What we're building</h2>
+    <h2>The Standard</h2>
+    <!-- LAYER-2 SWAP SEAM: this lead paragraph is the one supporting element
+         later replaced with confirmed buyer language (owner-gated). -->
+    <p class="lead">We publish and operate an evidence standard for judgment
+    claims &mdash; most vendors don't define one. Every claim is framed, labeled,
+    and limited by its receipt.</p>
     <div class="stubs">
       <div class="stub">
         <p class="lab">Provenance</p>
@@ -55,13 +63,25 @@
   </div>
 </section>
 
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>Forseti is an independent company building evidence-backed decision
+    infrastructure for consumer markets. It defines and operates the standard
+    its own work is held to.</p>
+    <p>Founded by [Founder name].</p>
+    <p class="contact-line" id="contact">Contact &mdash;
+    <a href="mailto:contact@forsetihq.com">contact@forsetihq.com</a></p>
+  </div>
+</section>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="row">
       <span class="f-wm">FORSETI</span>
       <div class="f-links">
         <a href="privacy.html">Privacy</a>
-        <a href="#" onclick="return false">Contact</a>
+        <a href="#contact">Contact</a>
       </div>
       <span class="f-copy">&copy; 2026 Forseti</span>
     </div>
